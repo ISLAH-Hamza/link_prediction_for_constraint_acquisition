@@ -1,0 +1,25 @@
+# IDE
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+
+# environments
+env/
+venv/
+.venv/
+modules.txt
+
+# results and logs of the campaigns
+results/
+results_*/
+logs/*
+!logs/.keep
+
+# notebooks
+.ipynb_checkpoints/
